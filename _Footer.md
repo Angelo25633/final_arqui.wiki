@@ -1,0 +1,1 @@
+![](https://paideia.pucp.edu.pe/cursos/pluginfile.php/3795801/mod_resource/content/1/enunciado_faltante.png)
